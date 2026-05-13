@@ -24,13 +24,13 @@ def check_password_strength(password):
 
 password = input("Enter password: ")
 
-score = check_password_strength(password)
+sc = check_password_strength(password)
 
-print("Strength Score:", score, "/5")
+print("Strength Score:", sc, "/5")
 
-if score <= 2:
+if sc <= 2:
     print("Strength: Weak")
-elif score <= 4:
+elif sc <= 4:
     print("Strength: Medium")
 else:
     print("Strength: Strong")
